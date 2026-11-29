@@ -128,12 +128,6 @@ class Abrham:
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Abrham-Assefa&theme=tokyonight&hide_border=true&border_radius=14" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abrham-Assefa&theme=tokyo-night&hide_border=true&area=true&bg_color=1a1b27&color=24c6dc&line=7c4dff&point=ffffff" width="95%" />
-
 </div>
 
 <!-- ═══════════════ TROPHIES ═══════════════ -->
@@ -145,10 +139,6 @@ class Abrham:
   <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" height="90" title="Pull Shark 🦈" />
   <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" height="90" title="YOLO 🎯" />
 </a>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Abrham-Assefa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" />
 
 </div>
 
