@@ -1,11 +1,9 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24c6dc&height=260&section=header&text=Abrham%20Assefa&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=AI%20%26%20Full-Stack%20Developer%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Ethiopia%20%F0%9F%87%AA%F0%9F%87%B9&descSize=18&descAlignY=62" width="100%" />
+<img src="files/banner.svg" width="100%" alt="Abrham Assefa banner" />
 
-<a href="https://github.com/Abrham-Assefa">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=24C6DC&center=true&vCenter=true&multiline=false&width=720&height=60&lines=%F0%9F%91%8B+Hi%2C+I'm+Abrham+Assefa+Habtamu;%F0%9F%A7%A0+I+teach+machines+to+see+%26+understand;%F0%9F%9A%80+Building+AI+that+solves+real+problems;%F0%9F%8C%8D+Making+tech+for+Ethiopia+%26+beyond;%E2%9A%A1+Turning+ideas+into+products" alt="Typing SVG" />
-</a>
+<img src="files/typing.svg" alt="typing animation" />
 
 <br/>
 
@@ -208,6 +206,6 @@ timeline
 
 <sub>⭐ If you like my work, drop a star on a repo — it keeps me going!</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24c6dc,50:302b63,100:0f0c29&height=140&section=footer&animation=fadeIn" width="100%" />
+<img src="files/footer.svg" width="100%" alt="footer" />
 
 </div>
